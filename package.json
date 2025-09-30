@@ -1,0 +1,13 @@
+{
+  "name": "spotify",
+  "version": "1.0.0",
+  "description": "This is a project copy of Spotify Web",
+  "main": "index.js",
+  "style": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "João Eduardo Pinheiro de Toledo",
+  "license": "ISC"
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Spotify</title>
+</head>
+
+<body>
+    <header>
+
+        <div class="path">
+
+            <div class="logo">
+                <a href="/index.html"><img src="/assets/Spotify_Primary_Logo_RGB_White.png" alt="logo Spotify"></a>
+            </div>
+
+            <div class="navbar">
+                <div class="searchbar">
+
+                    <div class="home">
+                        <a href="#"><img src="/assets/home.png" alt="home"></a>
+                    </div>
+
+                    <div class="search">
+                        <input type="text" class="search-txt" placeholder="O que você quer ouvir?">
+
+                        <div class="navegar">
+                            <a href="#"><img src="/assets/icons8-cardápio.svg" alt="navegar"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="navigation">
+
+                <button class="premium">Premium</button>
+                <button class="support">Suporte</button>
+                <button class="download">Baixar</button>
+
+                <div class="linha-vertical"></div>
+
+                <a class="button-install" href="#">
+
+                    <img src="/assets/icons8-baixar-32.png" alt="instalar" class="icon-install">
+                    <span>Instalar aplicativo</span>
+                </a>
+
+                <div class="btn-login">
+
+                    <button class="btn-inscreva">Inscrever-se</button>
+                    <button class="btn-entrar" type="submit">Entrar</button>
+                </div>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main>
+        <section class="biblioteca">
+            <div class="head">
+                <h2>Sua Biblioteca</h3>
+                    <img src="/assets/adicionar.png" alt="Criar-Playlist" class="playlist-img">
+            </div>
+
+            <div class="content">
+                <div class="playlist">
+                    <h3>Crie sua primeira playlist</h3>
+                    <p>É fácil, vamos te ajudar.</p>
+
+                    <div class="btn-create-playlist">
+                        <a href="#">Criar playlist</a>
+                    </div>
+                </div>
+
+                <div class="podcast">
+                    <h3>Que tal seguir um podcast novo?</h3>
+                    <p>Avisaremos você sobre novos episódios</p>
+
+                    <div class="btn-explore-podcast">
+                        <a href="#">Explore podcasts</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="footer-links">
+                    <a href="#">Legal</a>
+                    <a href="#">Segurança e Centro de privacidade</a>
+                    <a href="#">Política de privacidade</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Sobre anúncios</a>
+                    <a href="#">Acessibilidade</a>
+                </div>
+
+                <div class="cookies">
+                    <a href="#">Cookies</a>
+                </div>
+
+                <div class="footer-language">
+                    <button>
+                        🌐 Português do Brasil
+                    </button>
+                </div>
+        </section>
+
+        <div class="conteudo">
+
+            <section class="musicas-em-alta">
+
+                <h2 class="music-text">Músicas em alta <span class="mostra-tudo">Mostrar tudo</span></h2>
+
+                <button class="btn-left" onclick="Left()">&#10094</button>
+                <button class="btn-right" onclick="Right()">&#10095</button>
+
+                <div class="carousel-wrapper">
+
+                    <div class="scroll-container" id="musicas-em-alta">
+                        <!-- Os cards vão ser inseridos dinamicamente pelo JS -->
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="artistas-populares">
+
+                <h2 class="artist-text">Artistas Populares <span class="mostra-tudo">Mostrar tudo</span></h2>
+
+                <button class="btn-leftArtists" onclick="LeftArtists()">&#10094</button>
+                <button class="btn-rightArtists" onclick="RightArtists()">&#10095</button>
+
+                <div class="carousel-wrapperArtists">
+
+                    <div class="scroll-container" id="artistas-populares">
+                        <!-- Os cards vão ser inseridos dinamicamente pelo JS -->
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h4 class="premium-test">
+                Testar o Premium de graça
+            </h4>
+
+            <p class="premium-description">Inscreva-se para curtir música ilimitada e podcasts só com alguns anúncios. Não precisa de cartão de crédito.</p>
+        </div>
+
+        <button class="btn-footer">Inscreva-se grátis</button>
+    </footer>
+
+</body>
+
+<script src="/javascript/script.js" defer></script>
+
+</html>
